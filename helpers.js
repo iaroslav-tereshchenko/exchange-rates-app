@@ -1,0 +1,1 @@
+export const trimTo10Digits = (num) => parseFloat(num).toPrecision(10);

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" type="module" defer></script>
+    <title>Exchange rate app</title>
+</head>
+
+<body>
+    <div class="container">
+        <img src="exchange.png" alt="exchange currency image" class="logo">
+        <h1 class="title">exchange rates</h1>
+        <section class="exchange-section">
+            <div class="controls-wrapper">
+                <select name="fromSelect" class="currency-select" data-from-select></select>
+                <button class="swap-btn" data-swap-btn>swap</button>
+                <select name="toSelect" class="currency-select" data-to-select></select>
+            </div>
+
+            <div class="controls-wrapper"> 
+                <input type="number" class="exchange-input" data-first-exchange-input>
+                <span>=</span>
+                <input type="number" class="exchange-input" data-second-exchange-input>
+            </div>
+
+            <p data-exchange-rates-info></p>
+        </section>
+    </div>
+
+</body>
+
+</html>
